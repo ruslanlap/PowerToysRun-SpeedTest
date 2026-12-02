@@ -38,12 +38,12 @@ jobs:
             Where-Object { $_ }
 
           foreach ($project in $projects) {
-            snyk test --file=$project --package-manager=nuget
+            snyk test --file=$project
             if ($LASTEXITCODE -ne 0) {
               exit $LASTEXITCODE
             }
 
-            snyk monitor --file=$project --package-manager=nuget
+            snyk monitor --file=$project
             if ($LASTEXITCODE -ne 0) {
               exit $LASTEXITCODE
             }
