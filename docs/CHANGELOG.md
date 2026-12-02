@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.0](https://github.com/ruslanlap/PowerToysRun-SpeedTest/compare/v1.2.0...v1.3.0) - 2026-12-02
+
+### Changed
+- The speed test panel is now a full-screen overlay: the monitor under the cursor dims and the test appears in a centered card.
+- New animated speedometers with a glowing value arc, scale marks and a smoothly moving needle. The active phase is highlighted.
+- After the test, clicking the dimmed area closes the overlay. During a test only Esc or Cancel stops it.
+- Animations follow the Windows animation setting; high-contrast themes get a plain, opaque overlay.
+
 ## [1.2.0](https://github.com/ruslanlap/PowerToysRun-SpeedTest/compare/v1.1.0...v1.2.0) - 2026-11-23
 
 ### Changed
