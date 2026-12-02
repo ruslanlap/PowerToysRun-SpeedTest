@@ -123,39 +123,32 @@ The overlay on Windows, rendered with example measurements: **while testing** an
 
 ## 📢 What's New in v1.4.0
 
-- More reliable tests: the plugin reads the Ookla CLI's machine-readable output. The overlay shows live latency, and **Details** adds ISP, jitter and the shareable result link.
-- `spt history` lists your last 10 results right in the launcher; Enter copies one with its link.
-- Faster launcher: searches no longer read the disk, and the CLI is found without starting extra processes.
-- History is kept in PowerToys' plugin settings folder, so it survives reinstalls (your old history moves over automatically).
-- New setting: preferred Speedtest server ID.
-- Removed "Quick Speed Test": it ran the same full test, only without the overlay.
+- **More reliable tests** — parses Ookla CLI JSONL output; overlay shows live latency, and **Details** adds ISP, jitter, and the shareable result link.
+- **Inline history (`spt history`)** — lists your last 10 results right in the launcher; press Enter to copy one with its link.
+- **Faster launcher** — searches no longer hit the disk, and the CLI is located without spawning extra processes.
+- **Persistent history** — stored in PowerToys' plugin settings folder so it survives reinstalls (legacy history migrates automatically).
+- **Preferred server ID** — new optional setting in PowerToys Run → SpeedTest.
+- **Removed "Quick Speed Test"** — it ran the same full test, only without the overlay.
 
-## 📢 What's New in v1.3.0
+<details>
+<summary><b>Previous releases (v1.0.7 – v1.3.0)</b></summary>
 
-- Full-screen overlay: the monitor under your cursor dims and the test appears in a centered card.
-- Animated speedometers with a glowing arc, scale marks and a smoothly moving needle.
-- The active phase (download or upload) is highlighted; a pulsing dot shows the test is running.
-- Respects Windows animation settings and high-contrast themes.
+### v1.3.0
+- Full-screen dimmed overlay with centered card and animated speedometers (glowing arc, scale marks, smooth needle).
+- Active download/upload phase highlight, pulsing status indicator, and respect for Windows animation & high-contrast settings.
 
-## 📢 What's New in v1.2.0
+### v1.2.0
+- Compact panel with live download/upload dials, inline **Run again**, and cancel-on-close.
 
-- Compact panel with live download and upload dials.
-- Run again without reopening the panel; closing it cancels a running test.
-- Keeps Ookla CLI, history, and detailed results without added runtime dependencies.
+### v1.1.0
+- Inline `spt last` (most recent result) and `spt stats` (avg/best speeds) directly in search results.
 
-## 📢 What's New in v1.1.0
+### v1.0.7
+- `Esc` to cancel/close, improved error handling, lower resource usage, and clearer cancellation feedback.
 
-- **🕒 Inline Last Result** — `spt last` shows your most recent test result without re-running; click to copy
-- **📈 Inline Stats** — `spt stats` shows avg/best download & upload across all saved tests
-- **🛡️ History helpers** — faster access to history data directly in the search results
+</details>
 
-## 📢 What's New in v1.0.7
-
-- **⌨️ Improved Controls** - Press `Esc` to cancel a running test or close results window
-- **🛡️ Better Error Handling** - Improved handling of network connectivity issues
-- **⚡ Optimized Performance** - Reduced resource usage during tests
-- **🖱️ Enhanced UI Responsiveness** - More responsive interface during long-running tests
-- **📝 Clear User Feedback** - Better feedback when test is canceled by user
+> See [CHANGELOG.md](docs/CHANGELOG.md) for the full release history.
 
 ## 🛠️ Building from Source
 - Requires .NET 6+ SDK and Windows 10/11
