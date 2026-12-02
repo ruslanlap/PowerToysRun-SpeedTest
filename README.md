@@ -67,7 +67,7 @@
 ## ✨ Features
 - ⚡ One-command internet speed test from PowerToys Run
 - 📊 Shows download, upload, ping, server info, and shareable result URL
-- 🖼️ Full-screen overlay inspired by [Omarchy's network speed test](https://github.com/omacom/omarchy/blob/fee089f1647a4dc57e473c7c8df88478ee260b16/shell/plugins/panels/speedtest/Panel.qml): the screen dims and two animated speedometers show live download and upload. **Run again** retests; **Esc** cancels or closes. The test still uses Ookla's CLI.
+- 🖼️ Full-screen overlay: the screen dims and two animated speedometers show live download and upload. **Run again** retests; **Esc** cancels or closes. The test still uses Ookla's CLI.
 - 🎨 Dark/light launcher icons and Windows high-contrast support in the test panel
 - 📋 Optional clipboard integration (configurable in settings)
 - 🛡️ Improved stability and error handling
@@ -128,7 +128,7 @@ The overlay on Windows, rendered with example measurements: **while testing** an
 
 ## 📢 What's New in v1.2.0
 
-- Compact Omarchy-inspired panel with live download and upload dials.
+- Compact panel with live download and upload dials.
 - Run again without reopening the panel; closing it cancels a running test.
 - Keeps Ookla CLI, history, and detailed results without added runtime dependencies.
 
