@@ -5,7 +5,7 @@ on:
     branches: [ccr-3abf4005-niaj39]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   preview:
@@ -22,7 +22,12 @@ jobs:
           & $exe.FullName "$PWD/preview"
           Get-ChildItem preview
         shell: pwsh
-      - uses: actions/upload-artifact@v4
-        with:
-          name: panel-preview
-          path: preview/*.png
+      - run: |
+          New-Item -ItemType Directory -Force tools/PanelPreview/out | Out-Null
+          Copy-Item preview/*.png tools/PanelPreview/out/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/PanelPreview/out
+          git commit -m "Add rendered panel previews"
+          git push origin HEAD:${{ github.ref_name }}
+        shell: pwsh
