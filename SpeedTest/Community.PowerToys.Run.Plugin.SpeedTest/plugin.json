@@ -4,7 +4,7 @@
   "IsGlobal": false,
   "Name": "SpeedTest",
   "Author": "ruslanlap",
-  "Version": "1.2.0",
+  "Version": "1.3.0",
   "Language": "csharp",
   "Website": "https://github.com/ruslanlap/PowerToysRun-SpeedTest",
   "ExecuteFileName": "Community.PowerToys.Run.Plugin.SpeedTest.dll",

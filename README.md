@@ -13,7 +13,7 @@
   </a>
   <img src="https://img.shields.io/maintenance/yes/2026" alt="Maintenance">
   <img src="https://img.shields.io/badge/C%23-.NET-512BD4" alt="C# .NET">
-  <img src="https://img.shields.io/badge/version-v1.2.0-brightgreen" alt="Version">
+  <img src="https://img.shields.io/badge/version-v1.3.0-brightgreen" alt="Version">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome">
   <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/stargazers">
     <img src="https://img.shields.io/github/stars/ruslanlap/PowerToysRun-SpeedTest" alt="GitHub stars">
@@ -40,10 +40,10 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.2.0/SpeedTest-1.2.0-x64.zip">
+  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-x64.zip">
     <img src="https://img.shields.io/badge/⬇️_DOWNLOAD-x64-blue?style=for-the-badge&logo=github" alt="Download x64">
   </a>
-  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.2.0/SpeedTest-1.2.0-ARM64.zip">
+  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-ARM64.zip">
     <img src="https://img.shields.io/badge/⬇️_DOWNLOAD-ARM64-blue?style=for-the-badge&logo=github" alt="Download ARM64">
   </a>
 </div>
@@ -67,7 +67,7 @@
 ## ✨ Features
 - ⚡ One-command internet speed test from PowerToys Run
 - 📊 Shows download, upload, ping, server info, and shareable result URL
-- 🖼️ Compact dark panel inspired by [Omarchy's network speed test](https://github.com/omacom/omarchy/blob/fee089f1647a4dc57e473c7c8df88478ee260b16/shell/plugins/panels/speedtest/Panel.qml): live download/upload dials, **Run again**, and **Esc** to cancel or close. The test still uses Ookla's CLI.
+- 🖼️ Full-screen overlay: the screen dims and two animated speedometers show live download and upload. **Run again** retests; **Esc** cancels or closes. The test still uses Ookla's CLI.
 - 🎨 Dark/light launcher icons and Windows high-contrast support in the test panel
 - 📋 Optional clipboard integration (configurable in settings)
 - 🛡️ Improved stability and error handling
@@ -78,11 +78,11 @@
 ## 🎬 Demo
 
 <div align="center">
-  <img src="SpeedTest/data/omarchy-panel-live.png" alt="SpeedTest in progress: live download and upload dials, with a Cancel button" width="440">
-  <img src="SpeedTest/data/omarchy-panel-result.png" alt="Completed SpeedTest: download, upload, latency, and a Run again button in the same panel" width="440">
+  <img src="SpeedTest/data/overlay-live.png" alt="Speed test overlay over a dimmed desktop: the download speedometer shows the finished result while the upload speedometer is still measuring" width="800">
+  <img src="SpeedTest/data/overlay-result.png" alt="Completed speed test overlay: download, upload and latency, with Run again, Details and Close buttons" width="800">
 </div>
 
-The new WPF panel on Windows, rendered with example measurements: **while testing** and **after completion**.
+The overlay on Windows, rendered with example measurements: **while testing** and **after completion**.
 
 ## ⚡ Installation
 
@@ -92,8 +92,8 @@ The new WPF panel on Windows, rendered with example measurements: **while testin
 
 ### Steps
 1. Download the appropriate ZIP file for your platform:
-   - [x64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.2.0/SpeedTest-1.2.0-x64.zip)
-   - [ARM64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.2.0/SpeedTest-1.2.0-ARM64.zip)
+   - [x64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-x64.zip)
+   - [ARM64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-ARM64.zip)
 
 2. Extract the ZIP file to your PowerToys plugins directory:
    ```
@@ -112,16 +112,23 @@ The new WPF panel on Windows, rendered with example measurements: **while testin
 ## 🚀 Usage     
 - Open PowerToys Run (`Alt+Space`)
 - Type `spt` and select `Run Speed Test`
-- Watch download and upload on two live dials. Results stay in the same panel.
-- Select **Run again** to retest, or press `Esc` to cancel or close.
+- The screen dims and two animated speedometers show download and upload live. Results stay on the overlay.
+- Select **Run again** to retest, or press `Esc` to cancel or close. After the test, clicking the dimmed area also closes it.
 - Configure clipboard settings in PowerToys settings
 - Click the result URL to view/share your result online
 - Type `spt last` to instantly see your last result (no re-test needed)
 - Type `spt stats` to see average / best speeds across all saved tests
 
+## 📢 What's New in v1.3.0
+
+- Full-screen overlay: the monitor under your cursor dims and the test appears in a centered card.
+- Animated speedometers with a glowing arc, scale marks and a smoothly moving needle.
+- The active phase (download or upload) is highlighted; a pulsing dot shows the test is running.
+- Respects Windows animation settings and high-contrast themes.
+
 ## 📢 What's New in v1.2.0
 
-- Compact Omarchy-inspired panel with live download and upload dials.
+- Compact panel with live download and upload dials.
 - Run again without reopening the panel; closing it cancels a running test.
 - Keeps Ookla CLI, history, and detailed results without added runtime dependencies.
 
