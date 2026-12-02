@@ -20,7 +20,7 @@ namespace Community.PowerToys.Run.Plugin.SpeedTest.UnitTests
 
             panel.BeginRun();
             Assert.IsFalse(retry.IsEnabled);
-            panel.UpdateProgress(125.5, null, "Measuring download…", "Test server");
+            panel.UpdateProgress(new SpeedTestProgress(SpeedTestPhase.Download, "Test server", 7.2, 125.5));
             Assert.AreEqual("Measuring download…", status.Text);
 
             panel.Finish(new SpeedTestResult());

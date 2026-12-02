@@ -13,7 +13,7 @@
   </a>
   <img src="https://img.shields.io/maintenance/yes/2026" alt="Maintenance">
   <img src="https://img.shields.io/badge/C%23-.NET-512BD4" alt="C# .NET">
-  <img src="https://img.shields.io/badge/version-v1.3.0-brightgreen" alt="Version">
+  <img src="https://img.shields.io/badge/version-v1.4.0-brightgreen" alt="Version">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome">
   <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/stargazers">
     <img src="https://img.shields.io/github/stars/ruslanlap/PowerToysRun-SpeedTest" alt="GitHub stars">
@@ -40,10 +40,10 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-x64.zip">
+  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.4.0/SpeedTest-1.4.0-x64.zip">
     <img src="https://img.shields.io/badge/⬇️_DOWNLOAD-x64-blue?style=for-the-badge&logo=github" alt="Download x64">
   </a>
-  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-ARM64.zip">
+  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.4.0/SpeedTest-1.4.0-ARM64.zip">
     <img src="https://img.shields.io/badge/⬇️_DOWNLOAD-ARM64-blue?style=for-the-badge&logo=github" alt="Download ARM64">
   </a>
 </div>
@@ -92,8 +92,8 @@ The overlay on Windows, rendered with example measurements: **while testing** an
 
 ### Steps
 1. Download the appropriate ZIP file for your platform:
-   - [x64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-x64.zip)
-   - [ARM64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-ARM64.zip)
+   - [x64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.4.0/SpeedTest-1.4.0-x64.zip)
+   - [ARM64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.4.0/SpeedTest-1.4.0-ARM64.zip)
 
 2. Extract the ZIP file to your PowerToys plugins directory:
    ```
@@ -111,13 +111,24 @@ The overlay on Windows, rendered with example measurements: **while testing** an
 
 ## 🚀 Usage     
 - Open PowerToys Run (`Alt+Space`)
-- Type `spt` and select `Run Speed Test`
-- The screen dims and two animated speedometers show download and upload live. Results stay on the overlay.
+- Type `spt` and select **Run speed test**
+- The screen dims and two animated speedometers show latency, download and upload live. Results stay on the overlay.
 - Select **Run again** to retest, or press `Esc` to cancel or close. After the test, clicking the dimmed area also closes it.
-- Configure clipboard settings in PowerToys settings
-- Click the result URL to view/share your result online
-- Type `spt last` to instantly see your last result (no re-test needed)
-- Type `spt stats` to see average / best speeds across all saved tests
+- Select **Details** to see ISP, jitter and the shareable Speedtest result link
+- `spt last` — your most recent result; Enter copies it
+- `spt history` — the last 10 results; Enter copies one (with its result link)
+- `spt stats` — average and best speeds across saved tests
+- While a test runs, `spt` shows its live progress and a **Cancel** command
+- PowerToys settings → PowerToys Run → SpeedTest: copy results to clipboard, save history, and an optional preferred server ID
+
+## 📢 What's New in v1.4.0
+
+- More reliable tests: the plugin reads the Ookla CLI's machine-readable output. The overlay shows live latency, and **Details** adds ISP, jitter and the shareable result link.
+- `spt history` lists your last 10 results right in the launcher; Enter copies one with its link.
+- Faster launcher: searches no longer read the disk, and the CLI is found without starting extra processes.
+- History is kept in PowerToys' plugin settings folder, so it survives reinstalls (your old history moves over automatically).
+- New setting: preferred Speedtest server ID.
+- Removed "Quick Speed Test": it ran the same full test, only without the overlay.
 
 ## 📢 What's New in v1.3.0
 
@@ -199,7 +210,7 @@ SpeedTest/
 
 ## 🔒 Security & Privacy
 
-- The plugin does not store your test history
+- Test history (last 50 results) is stored only on your PC, in PowerToys Run's plugin settings folder; turn it off in settings
 - All tests are performed locally using the official speedtest CLI
 - No third-party APIs or data collection
 - Optional clipboard integration (disabled by default)
