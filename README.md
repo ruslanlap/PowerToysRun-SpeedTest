@@ -127,10 +127,6 @@ The overlay on Windows, rendered with example measurements: **while testing** an
 - Animated speedometers with a glowing arc, scale marks and a smoothly moving needle.
 - The active phase (download or upload) is highlighted; a pulsing dot shows the test is running.
 - Respects Windows animation settings and high-contrast themes.
-- Reads the Ookla CLI's machine-readable output: live latency, plus ISP, jitter and the shareable result link in **Details**.
-- `spt history` lists recent results right in the launcher; the slow "Quick test" (same test, no overlay) is gone.
-- Launcher searches no longer read the disk; history moved to PowerToys' plugin settings folder and survives reinstalls.
-- New setting: preferred Speedtest server ID.
 
 ## 📢 What's New in v1.2.0
 
