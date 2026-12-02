@@ -14,7 +14,17 @@
     <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases">
       <img src="https://img.shields.io/github/downloads/ruslanlap/PowerToysRun-SpeedTest/total?label=downloads" alt="Total Downloads">
     </a>
+    <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/stargazers">
+      <img src="https://img.shields.io/github/stars/ruslanlap/PowerToysRun-SpeedTest" alt="GitHub stars">
+    </a>
+    <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/issues">
+      <img src="https://img.shields.io/github/issues/ruslanlap/PowerToysRun-SpeedTest" alt="GitHub issues">
+    </a>
+    <img src="https://img.shields.io/badge/C%23-.NET%209-512BD4" alt="C# .NET 9">
+    <img src="https://img.shields.io/badge/PowerToys-Compatible-0078D4" alt="PowerToys Compatible">
     <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey" alt="Platform">
+    <img src="https://img.shields.io/maintenance/yes/2026" alt="Maintenance">
+    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome">
     <a href="https://opensource.org/licenses/MIT">
       <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License">
     </a>
@@ -175,6 +185,12 @@ See [docs/CHANGELOG.md](docs/CHANGELOG.md) for the full release history.
 
 Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
+## Support
+
+If you find this plugin useful, you can support its development:
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://ruslanlap.github.io/ruslanlap_buymeacoffe/)
+
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
@@ -183,4 +199,3 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 - [Microsoft PowerToys](https://github.com/microsoft/PowerToys)
 - [Ookla Speedtest CLI](https://www.speedtest.net/apps/cli)
-- [Buy me a coffee](https://ruslanlap.github.io/ruslanlap_buymeacoffe/) — optional support for ongoing maintenance
