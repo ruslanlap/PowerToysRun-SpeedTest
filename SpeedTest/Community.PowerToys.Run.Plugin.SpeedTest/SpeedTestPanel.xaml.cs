@@ -329,7 +329,7 @@ namespace Community.PowerToys.Run.Plugin.SpeedTest
                 // The needle floats between the number and the scale, so it never covers the reading.
                 _needle = new Polygon
                 {
-                    Points = new PointCollection { new Point(C + 62, C - 3.5), new Point(C + R - 30, C - 1), new Point(C + R - 30, C + 1), new Point(C + 62, C + 3.5) },
+                    Points = new PointCollection { new Point(C + 60, C - 4), new Point(C + R - 12, C - 1), new Point(C + R - 12, C + 1), new Point(C + 60, C + 4) },
                     Fill = highContrast ? text : new SolidColorBrush(Colors.White),
                     RenderTransform = _needleRotation,
                     Effect = highContrast ? null : new DropShadowEffect { Color = to, BlurRadius = 12, ShadowDepth = 0, Opacity = 0.9 },
