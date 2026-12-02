@@ -13,7 +13,7 @@
   </a>
   <img src="https://img.shields.io/maintenance/yes/2026" alt="Maintenance">
   <img src="https://img.shields.io/badge/C%23-.NET-512BD4" alt="C# .NET">
-  <img src="https://img.shields.io/badge/version-v1.3.0-brightgreen" alt="Version">
+  <img src="https://img.shields.io/badge/version-v1.4.0-brightgreen" alt="Version">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome">
   <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/stargazers">
     <img src="https://img.shields.io/github/stars/ruslanlap/PowerToysRun-SpeedTest" alt="GitHub stars">
@@ -40,10 +40,10 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-x64.zip">
+  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.4.0/SpeedTest-1.4.0-x64.zip">
     <img src="https://img.shields.io/badge/⬇️_DOWNLOAD-x64-blue?style=for-the-badge&logo=github" alt="Download x64">
   </a>
-  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-ARM64.zip">
+  <a href="https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.4.0/SpeedTest-1.4.0-ARM64.zip">
     <img src="https://img.shields.io/badge/⬇️_DOWNLOAD-ARM64-blue?style=for-the-badge&logo=github" alt="Download ARM64">
   </a>
 </div>
@@ -92,8 +92,8 @@ The overlay on Windows, rendered with example measurements: **while testing** an
 
 ### Steps
 1. Download the appropriate ZIP file for your platform:
-   - [x64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-x64.zip)
-   - [ARM64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.3.0/SpeedTest-1.3.0-ARM64.zip)
+   - [x64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.4.0/SpeedTest-1.4.0-x64.zip)
+   - [ARM64 version](https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.4.0/SpeedTest-1.4.0-ARM64.zip)
 
 2. Extract the ZIP file to your PowerToys plugins directory:
    ```
@@ -120,6 +120,15 @@ The overlay on Windows, rendered with example measurements: **while testing** an
 - `spt stats` — average and best speeds across saved tests
 - While a test runs, `spt` shows its live progress and a **Cancel** command
 - PowerToys settings → PowerToys Run → SpeedTest: copy results to clipboard, save history, and an optional preferred server ID
+
+## 📢 What's New in v1.4.0
+
+- More reliable tests: the plugin reads the Ookla CLI's machine-readable output. The overlay shows live latency, and **Details** adds ISP, jitter and the shareable result link.
+- `spt history` lists your last 10 results right in the launcher; Enter copies one with its link.
+- Faster launcher: searches no longer read the disk, and the CLI is found without starting extra processes.
+- History is kept in PowerToys' plugin settings folder, so it survives reinstalls (your old history moves over automatically).
+- New setting: preferred Speedtest server ID.
+- Removed "Quick Speed Test": it ran the same full test, only without the overlay.
 
 ## 📢 What's New in v1.3.0
 

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0](https://github.com/ruslanlap/PowerToysRun-SpeedTest/compare/v1.3.0...v1.4.0) - 2026-12-02
+
 ### Changed
 - The test reads the Ookla CLI's JSON Lines output instead of matching human-readable text. The overlay shows live latency; Details now has ISP, jitter and the shareable result link.
 - `spt history` lists the last 10 results in the launcher (Enter copies one) instead of a message box.
