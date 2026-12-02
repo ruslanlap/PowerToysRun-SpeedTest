@@ -14,6 +14,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - New animated speedometers with a glowing value arc, scale marks and a smoothly moving needle. The active phase is highlighted.
 - After the test, clicking the dimmed area closes the overlay. During a test only Esc or Cancel stops it.
 - Animations follow the Windows animation setting; high-contrast themes get a plain, opaque overlay.
+- The test reads the Ookla CLI's JSON Lines output instead of matching human-readable text. The overlay shows live latency; Details now has ISP, jitter and the shareable result link.
+- `spt history` lists the last 10 results in the launcher (Enter copies one) instead of a message box.
+- Launcher queries use in-memory history instead of reading the history file on every keystroke.
+- History moved to PowerToys Run's plugin settings folder, so reinstalling the plugin keeps it. The old file is migrated automatically.
+- Added a "Preferred server ID" setting.
+
+### Removed
+- "Quick Speed Test": it ran the same full test without the overlay, cancel button or history.
+- The "Show notifications" setting and the plugin's own `settings.json`; PowerToys stores the remaining settings itself.
+
+### Fixed
+- Saved speeds lost their decimals (integer division).
 
 ## [1.2.0](https://github.com/ruslanlap/PowerToysRun-SpeedTest/compare/v1.1.0...v1.2.0) - 2026-11-23
 

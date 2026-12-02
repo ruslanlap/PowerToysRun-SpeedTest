@@ -111,13 +111,15 @@ The overlay on Windows, rendered with example measurements: **while testing** an
 
 ## 🚀 Usage     
 - Open PowerToys Run (`Alt+Space`)
-- Type `spt` and select `Run Speed Test`
-- The screen dims and two animated speedometers show download and upload live. Results stay on the overlay.
+- Type `spt` and select **Run speed test**
+- The screen dims and two animated speedometers show latency, download and upload live. Results stay on the overlay.
 - Select **Run again** to retest, or press `Esc` to cancel or close. After the test, clicking the dimmed area also closes it.
-- Configure clipboard settings in PowerToys settings
-- Click the result URL to view/share your result online
-- Type `spt last` to instantly see your last result (no re-test needed)
-- Type `spt stats` to see average / best speeds across all saved tests
+- Select **Details** to see ISP, jitter and the shareable Speedtest result link
+- `spt last` — your most recent result; Enter copies it
+- `spt history` — the last 10 results; Enter copies one (with its result link)
+- `spt stats` — average and best speeds across saved tests
+- While a test runs, `spt` shows its live progress and a **Cancel** command
+- PowerToys settings → PowerToys Run → SpeedTest: copy results to clipboard, save history, and an optional preferred server ID
 
 ## 📢 What's New in v1.3.0
 
@@ -125,6 +127,10 @@ The overlay on Windows, rendered with example measurements: **while testing** an
 - Animated speedometers with a glowing arc, scale marks and a smoothly moving needle.
 - The active phase (download or upload) is highlighted; a pulsing dot shows the test is running.
 - Respects Windows animation settings and high-contrast themes.
+- Reads the Ookla CLI's machine-readable output: live latency, plus ISP, jitter and the shareable result link in **Details**.
+- `spt history` lists recent results right in the launcher; the slow "Quick test" (same test, no overlay) is gone.
+- Launcher searches no longer read the disk; history moved to PowerToys' plugin settings folder and survives reinstalls.
+- New setting: preferred Speedtest server ID.
 
 ## 📢 What's New in v1.2.0
 
@@ -199,7 +205,7 @@ SpeedTest/
 
 ## 🔒 Security & Privacy
 
-- The plugin does not store your test history
+- Test history (last 50 results) is stored only on your PC, in PowerToys Run's plugin settings folder; turn it off in settings
 - All tests are performed locally using the official speedtest CLI
 - No third-party APIs or data collection
 - Optional clipboard integration (disabled by default)

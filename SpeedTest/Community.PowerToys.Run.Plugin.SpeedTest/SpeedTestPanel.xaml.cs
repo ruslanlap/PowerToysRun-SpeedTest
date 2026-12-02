@@ -79,16 +79,27 @@ namespace Community.PowerToys.Run.Plugin.SpeedTest
             _upload.SetActive(false);
         }
 
-        public void UpdateProgress(double? download, double? upload, string status, string server)
+        public void UpdateProgress(SpeedTestProgress progress)
         {
-            Status.Text = status;
-            Summary.Text = server;
-            _download.Set(download);
-            _upload.Set(upload);
-            var uploading = upload.HasValue || (status?.Contains("upload", StringComparison.OrdinalIgnoreCase) ?? false);
+            if (progress == null) return;
+            Status.Text = progress.Phase switch
+            {
+                SpeedTestPhase.Ping => "Measuring latency…",
+                SpeedTestPhase.Download => "Measuring download…",
+                SpeedTestPhase.Upload => "Measuring upload…",
+                _ => "Connecting…",
+            };
+            var ping = progress.PingMs is double ms ? $"{ms:F1} ms ping" : null;
+            Summary.Text = Join(progress.Server, ping);
+            _download.Set(progress.DownloadMbps);
+            _upload.Set(progress.UploadMbps);
+            var uploading = progress.Phase == SpeedTestPhase.Upload;
             _download.SetActive(!uploading);
             _upload.SetActive(uploading);
         }
+
+        private static string Join(params string[] parts) =>
+            string.Join(" · ", Array.FindAll(parts, p => !string.IsNullOrWhiteSpace(p)));
 
         public void Finish(SpeedTestResult result, string error = null)
         {
@@ -98,9 +109,9 @@ namespace Community.PowerToys.Run.Plugin.SpeedTest
             {
                 _download.Set(result.DisplayDownloadSpeed);
                 _upload.Set(result.DisplayUploadSpeed);
-                var server = result.Server?.Name;
-                var ping = result.Ping == null ? null : $"{result.Ping.Latency:F1} ms latency";
-                Summary.Text = string.IsNullOrWhiteSpace(server) ? ping : ping == null ? server : $"{server} · {ping}";
+                var ping = result.Ping == null ? null : $"{result.Ping.Latency:F1} ms ping";
+                var jitter = result.Ping == null || result.Ping.Jitter <= 0 ? null : $"{result.Ping.Jitter:F1} ms jitter";
+                Summary.Text = Join(result.Isp, result.Server?.Name, ping, jitter);
                 Summary.ToolTip = Summary.Text;
             }
             _download.SetActive(true);
